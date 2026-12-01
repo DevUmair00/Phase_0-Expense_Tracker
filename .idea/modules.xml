@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/Console_ExpenseTracker-Phase_0.iml" filepath="$PROJECT_DIR$/Console_ExpenseTracker-Phase_0.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Phase_0-ExpenseTracker.iml" filepath="$PROJECT_DIR$/Phase_0-ExpenseTracker.iml" />
     </modules>
   </component>
 </project>
